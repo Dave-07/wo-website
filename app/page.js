@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import bg from "@/public/bg.png";
+export const dynamic = "force-dynamic";
 
 export default function Page() {
   return (
